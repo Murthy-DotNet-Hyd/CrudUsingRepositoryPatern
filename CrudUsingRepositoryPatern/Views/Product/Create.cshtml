@@ -1,0 +1,11 @@
+﻿@model Product
+
+<h2>Add Product</h2>
+<form asp-action="Create" method="post">
+    <label>Id:</label> <input asp-for="Id" /><br />
+    <label>Name:</label> <input asp-for="Name" /><br />
+    <label>price:</label> <input asp-for="price" /><br />
+
+    <button type="submit">Save</button>
+</form>
+

@@ -1,0 +1,25 @@
+﻿<h2>Products List</h2>
+<a asp-action="Create">Add New Product</a>
+<table border="1" cellpadding="5">
+    <tr>
+        <th>Id</th>
+        <th>Name</th>
+        <th>price</th>
+       
+    </tr>
+    @foreach (var pro in Model)
+    {
+        <tr>
+            <td>@pro.Id</td>
+            <td>@pro.Name</td>
+            <td>@pro.price</td>
+
+            <td>
+                <a asp-action="Details" asp-route-id="@pro.Id">Details</a> |
+                <a asp-action="Edit" asp-route-id="@pro.Id">Edit</a> |
+                <a asp-action="Delete" asp-route-id="@pro.Id">Delete</a>
+            </td>
+        </tr>
+    }
+</table>
+
